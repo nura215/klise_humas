@@ -1,0 +1,519 @@
+.table-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+}
+
+.users-page-actions {
+    display: grid;
+    justify-items: stretch;
+    gap: 14px;
+}
+
+.users-page-actions__title h2 {
+    margin: 0;
+    color: #102347;
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.users-page-actions__controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.users-page-actions__controls .table-toolbar-button {
+    justify-self: end;
+}
+
+.users-table-card .admin-search-field__icon {
+    left: auto;
+    right: 16px;
+}
+
+.users-table-card .admin-table-search--with-icon {
+    padding-left: 16px;
+    padding-right: 42px;
+}
+
+.users-table-card .table-wrap {
+    padding-left: 0;
+    padding-right: 0;
+    scrollbar-gutter: auto;
+}
+
+.user-page-grid,
+.user-page-form,
+.user-page-form__grid,
+.user-page-form__actions,
+.excel-upload-form {
+    display: grid;
+    gap: 14px;
+}
+
+.admin-table--users {
+    min-width: 1180px;
+}
+
+.admin-table--users .admin-table__th:first-child,
+.admin-table--users .admin-table__td:first-child {
+    width: 56px;
+    color: #7e90ac;
+}
+
+.admin-table--users .admin-table__th:nth-child(2),
+.admin-table--users .admin-table__td:nth-child(2) {
+    width: 170px;
+}
+
+.admin-table--users .admin-table__th:nth-child(3),
+.admin-table--users .admin-table__td:nth-child(3) {
+    width: 180px;
+}
+
+.admin-table--users .admin-table__th:nth-child(4),
+.admin-table--users .admin-table__td:nth-child(4) {
+    width: 230px;
+}
+
+.admin-table--users .admin-table__th:nth-child(5),
+.admin-table--users .admin-table__td:nth-child(5) {
+    width: 190px;
+}
+
+.admin-table--users .admin-table__th:nth-child(6),
+.admin-table--users .admin-table__td:nth-child(6) {
+    width: 240px;
+}
+
+.admin-table--users .admin-table__td--actions {
+    min-width: 240px;
+}
+
+.admin-table--users .admin-table__td:nth-child(2) {
+    color: #0f264f;
+    font-weight: 400;
+}
+
+.user-cell__text {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.temporary-password {
+    display: block;
+    min-width: 180px;
+}
+
+.temporary-password__value,
+.temporary-password__empty {
+    display: inline;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.temporary-password__value {
+    color: #183b8c;
+    font-weight: 400;
+}
+
+.temporary-password__empty {
+    color: #6a7c98;
+    font-weight: 400;
+}
+
+.button-primary--small,
+.button-secondary--small,
+.button-danger--small {
+    min-height: 32px;
+    padding: 0 10px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    box-shadow: none;
+}
+
+.button-primary--small {
+    border: 1px solid transparent;
+    background: linear-gradient(180deg, #4b74f3 0%, #2f5de4 100%);
+}
+
+.button-secondary--small {
+    border: 1px solid #40506b;
+    background: #40506b;
+    color: #ffffff;
+}
+
+.button-danger--small {
+    border: 1px solid #ef495f;
+    background: #ef495f;
+    color: #ffffff;
+}
+
+.table-icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid #d5dfed;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #334666;
+    font-size: 0.98rem;
+    transition: transform 0.18s ease, border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.table-icon-button:hover {
+    transform: translateY(-1px);
+}
+
+.table-icon-button--edit {
+    border-color: #cfd9ea;
+    color: #445474;
+}
+
+.table-icon-button--edit:hover {
+    background: #eef3fb;
+    border-color: #bccae0;
+    color: #243a5e;
+}
+
+.table-icon-button--danger {
+    border-color: #ffd0d8;
+    background: #fff4f6;
+    color: #d9284a;
+    cursor: pointer;
+}
+
+.table-icon-button--danger:hover {
+    background: #ffe8ed;
+    border-color: #ffbcc9;
+    color: #bf1737;
+}
+
+.table-actions form {
+    margin: 0;
+}
+
+.user-page-form__hint {
+    color: #6f83a3;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.empty-state--table {
+    margin: 14px 0;
+}
+
+.user-page-heading {
+    margin-top: 10px;
+    margin-bottom: 22px;
+}
+
+.user-page-heading h1 {
+    margin: 0;
+    color: #102347;
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.user-page-heading p {
+    margin: 10px 0 0;
+    color: #7285a2;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.user-page-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 18px;
+}
+
+.user-page-grid > .panel-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.user-page-grid .section-headline {
+    margin-bottom: 22px;
+}
+
+.user-page-grid .button-primary,
+.user-page-grid .button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 176px;
+}
+
+.user-page-grid .button-primary {
+    border: 1px solid transparent;
+    background: linear-gradient(180deg, #4b74f3 0%, #2f5de4 100%);
+    box-shadow: 0 14px 28px rgba(47, 93, 228, 0.2);
+}
+
+.user-page-grid .button-primary:hover {
+    box-shadow: 0 16px 30px rgba(47, 93, 228, 0.24);
+}
+
+.panel-card--narrow {
+    max-width: 860px;
+}
+
+.user-page-form__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.user-page-form__grid--single {
+    grid-template-columns: 1fr;
+}
+
+.user-page-form__group {
+    display: grid;
+    gap: 8px;
+}
+
+.user-page-form__group--full {
+    grid-column: 1 / -1;
+}
+
+.user-page-form__group label {
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.user-page-form__group input,
+.user-page-form__group select {
+    min-height: 50px;
+    padding: 0 16px;
+    border: 1px solid #d7e2f4;
+    border-radius: 16px;
+    background: #ffffff;
+    font: inherit;
+    color: #102347;
+}
+
+.user-page-form__group input[type='file'] {
+    padding: 13px 16px;
+    min-height: unset;
+}
+
+.user-page-form__actions {
+    grid-template-columns: auto auto;
+    justify-content: end;
+    margin-top: 16px;
+}
+
+.user-page-form__actions--single {
+    grid-template-columns: auto;
+    justify-content: start;
+}
+
+.user-page-form__actions--submit-end {
+    grid-template-columns: auto;
+    justify-content: end;
+}
+
+.user-page-form__actions--start {
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+}
+
+.user-page-grid .user-page-form__actions--start {
+    grid-template-columns: repeat(2, auto);
+}
+
+.excel-dropzone {
+    display: grid;
+    gap: 14px;
+}
+
+.excel-dropzone__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.excel-dropzone__label {
+    display: grid;
+    justify-items: center;
+    gap: 12px;
+    min-height: 240px;
+    padding: 30px 24px;
+    border: 2px dashed #cddaf2;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #fcfdff 0%, #f4f8ff 100%);
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.excel-dropzone__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    border-radius: 22px;
+    background: linear-gradient(180deg, #4d75f3 0%, #2f5de4 100%);
+    color: #ffffff;
+    font-size: 1.8rem;
+    box-shadow: 0 18px 32px rgba(47, 93, 228, 0.22);
+}
+
+.excel-dropzone__title {
+    color: #102347;
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.excel-dropzone__meta {
+    max-width: 320px;
+    color: #6b7f9e;
+    font-size: 0.86rem;
+    line-height: 1.7;
+}
+
+.excel-dropzone__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 20px;
+    border: 1px solid #d8e3f3;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #223b63;
+    font-size: 0.84rem;
+    font-weight: 700;
+    box-shadow: 0 10px 22px rgba(34, 59, 99, 0.08);
+}
+
+.excel-dropzone__selected {
+    display: inline-block;
+    justify-self: center;
+    max-width: 100%;
+    color: #6b7f9e;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.excel-dropzone__selected span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.excel-dropzone.is-dragover .excel-dropzone__label,
+.excel-dropzone.is-filled .excel-dropzone__label {
+    border-color: #4b74f3;
+    background: linear-gradient(180deg, #f7faff 0%, #edf3ff 100%);
+    box-shadow: 0 18px 34px rgba(47, 93, 228, 0.12);
+}
+
+.excel-dropzone.is-dragover .excel-dropzone__label {
+    transform: translateY(-2px);
+}
+
+.excel-dropzone__label:hover {
+    border-color: #aac1ed;
+    background: linear-gradient(180deg, #fafdff 0%, #eff5ff 100%);
+}
+
+.excel-note,
+.excel-guide {
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: #f5f9ff;
+    border: 1px solid #dbe7f8;
+    color: #5f7698;
+    line-height: 1.75;
+}
+
+.excel-note p,
+.excel-guide p,
+.excel-guide ul {
+    margin: 0;
+}
+
+.excel-guide ul {
+    padding-left: 20px;
+}
+
+.excel-guide li + li {
+    margin-top: 6px;
+}
+
+@media (max-width: 1080px) {
+    .user-page-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 720px) {
+    .users-page-actions {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .users-page-actions__title h2 {
+        font-size: 1.72rem;
+    }
+
+    .users-page-actions__controls {
+        width: auto;
+        justify-content: flex-end;
+        gap: 8px;
+        flex-wrap: nowrap;
+    }
+
+    .users-page-actions__controls .table-toolbar-button {
+        width: auto;
+        min-height: 38px;
+        padding: 0 12px;
+        border-radius: 10px;
+        font-size: 0.74rem;
+        white-space: nowrap;
+    }
+
+    .user-page-form__grid,
+    .user-page-form__actions,
+    .user-page-form__actions--start {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 390px) {
+    .users-page-actions__controls {
+        gap: 6px;
+    }
+
+    .users-page-actions__controls .table-toolbar-button {
+        min-height: 36px;
+        padding: 0 10px;
+        font-size: 0.68rem;
+    }
+}

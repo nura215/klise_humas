@@ -1,0 +1,156 @@
+:root {
+    --line: #d8e4f5;
+    --text: #102347;
+    --soft: #70839f;
+    --surface: rgba(255, 255, 255, 0.94);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.register-page {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Sora', sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, #f9fbff 0%, #eff5ff 100%);
+}
+
+.register-shell,
+.register-stage {
+    min-height: 100vh;
+}
+
+.register-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(420px, 520px);
+}
+
+.register-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    background:
+        linear-gradient(110deg, rgba(8, 26, 66, 0.88), rgba(27, 95, 183, 0.2)),
+        url('/images/baground_login.png') center center / cover no-repeat;
+}
+
+.register-visual__hero {
+    width: min(84%, 560px);
+    filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.3));
+}
+
+.register-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+}
+
+.register-card {
+    width: min(100%, 460px);
+    padding: 34px 30px;
+    border-radius: 30px;
+    border: 1px solid rgba(214, 224, 239, 0.84);
+    background: var(--surface);
+    box-shadow: 0 24px 60px rgba(12, 42, 92, 0.14);
+}
+
+.register-card__header {
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+.register-card__logo {
+    width: 150px;
+    margin: 0 auto 14px;
+}
+
+.register-card__header h1 {
+    margin: 0 0 10px;
+    font-size: 2.1rem;
+}
+
+.register-card__header p {
+    margin: 0;
+    color: var(--soft);
+    line-height: 1.75;
+}
+
+.flash {
+    margin-bottom: 16px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    font-size: 0.92rem;
+}
+
+.flash--success,
+.flash--info {
+    background: #eef5ff;
+    color: #184b91;
+}
+
+.flash--error {
+    background: #fff1f3;
+    color: #a71e3d;
+}
+
+.register-form {
+    display: grid;
+    gap: 16px;
+}
+
+.register-form__group {
+    display: grid;
+    gap: 8px;
+}
+
+.register-form__group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.register-form__group input {
+    min-height: 52px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    font: inherit;
+}
+
+.register-form__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.button-primary {
+    min-height: 48px;
+    padding: 0 24px;
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #ff4d62 0%, #ef233c 100%);
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.text-link {
+    color: #d90429;
+    font-weight: 700;
+}
+
+@media (max-width: 920px) {
+    .register-stage {
+        grid-template-columns: 1fr;
+    }
+
+    .register-visual {
+        min-height: 280px;
+    }
+}
